@@ -7,7 +7,7 @@
     <title>tuuuukunのポートフォリオ</title>
   </head>
   <body>
-    <h1>tuuuukun</h1>
+    <h1>たかのポートフォリオ</h1>
 
     
     <h2>About</h2>
