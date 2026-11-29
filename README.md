@@ -25,7 +25,7 @@
     <table>
       <tr>
         <th>OS</th>
-        <td>Windows, Ubuntu など</td>
+        <td>Windows</td>
       </tr>
       <tr>
         <th>Engine, Frameworks</th>
@@ -37,7 +37,7 @@
       </tr>
       <tr>
         <th>資格・免許</th>
-        <td>情報処理技術者、LPIC など</td>
+        <td>半導体製造技士1級</td>
       </tr>
     </table>
 
