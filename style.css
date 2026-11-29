@@ -1,77 +1,169 @@
-/* --------------------
-        全体
--------------------- */
-
+/* 全体の配色 */
 :root {
-  --theme-color: #00a0a0;
+  color-scheme: dark;
+  --background: #141820;
+  --surface: #202630;
+  --text: #eef0f3;
+  --muted: #b9c0cc;
+  --accent: #edbd72;
+  --border: #38404d;
 }
 
+/* サイズの計算を統一 */
 * {
   box-sizing: border-box;
 }
 
-html, body {
-  width: 100%;
-  height: 100%;
+html {
+  background: var(--background);
 }
 
 body {
-  margin: 0;
-  padding: 30px;
-  color: #333;
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 64px 28px 80px;
+  color: var(--text);
+  font-family:
+    "Yu Gothic", "Hiragino Kaku Gothic ProN",
+    "Meiryo", sans-serif;
+  line-height: 1.9;
+  overflow-wrap: anywhere;
 }
 
-/* --------------------
-        見出し
--------------------- */
-
-h1, h2, h3 {
-  color: var(--theme-color);
-  border-bottom: dashed 0.1em var(--theme-color);
+/* 名前 */
+h1 {
+  margin: 0 0 48px;
+  color: var(--accent);
+  font-size: clamp(2.6rem, 8vw, 4.5rem);
+  line-height: 1.2;
+  letter-spacing: 0.05em;
 }
 
-/* --------------------
-        リンク
--------------------- */
+/* 見出し */
+h2 {
+  margin: 0 0 20px;
+  font-size: 1.8rem;
+}
 
+h3 {
+  margin: 52px 0 20px;
+  padding-left: 14px;
+  border-left: 4px solid var(--accent);
+  font-size: 1.35rem;
+  line-height: 1.5;
+}
+
+h4 {
+  margin: 28px 0 12px;
+  font-size: 1.05rem;
+}
+
+p {
+  margin: 0 0 20px;
+  color: var(--muted);
+}
+
+/* リンク */
 a {
-  color: var(--theme-color);
-  text-decoration: none;
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  transition: color 0.2s;
 }
 
-/* --------------------
-        リスト
--------------------- */
+a:hover {
+  color: #ffe0af;
+}
 
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 5px;
+  border-radius: 2px;
+}
+
+/* プロフィール・リンク一覧 */
 ul {
-  list-style: none;
-}
-li:before {
-  content: "★";
-  color: var(--theme-color);
+  margin: 0 0 24px;
+  padding: 20px 24px 20px 44px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
 }
 
-/* --------------------
-          表
--------------------- */
+li + li {
+  margin-top: 8px;
+}
 
+li::marker {
+  color: var(--accent);
+}
+
+/* スキル・経歴 */
 table {
+  width: 100%;
   border-spacing: 0;
-  border-collapse: collapse;
-  border: solid 1px #f0f0f0;
-  min-width: 70%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--surface);
 }
-tr {
-  background-color: #fff;
+
+th,
+td {
+  padding: 16px 20px;
+  text-align: left;
+  vertical-align: top;
 }
-tr:nth-child(2n) {
-  background-color: #f9f9f9;
-}
+
 th {
-  background: var(--theme-color);
-  color: #fff;
+  width: 32%;
+  color: var(--accent);
+  font-weight: 600;
 }
-th, td {
-  border: solid 1px #f0f0f0;
-  padding: 0.5rem;
+
+td {
+  color: var(--text);
+}
+
+tr + tr th,
+tr + tr td {
+  border-top: 1px solid var(--border);
+}
+
+/* 埋め込み作品：元の400px四方を維持し、小さな画面では縮小 */
+iframe {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  margin: 20px 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--surface);
+  box-shadow: 0 12px 32px rgb(0 0 0 / 25%);
+}
+
+/* スマートフォン */
+@media (max-width: 600px) {
+  body {
+    padding: 40px 20px 60px;
+  }
+
+  h1 {
+    margin-bottom: 36px;
+  }
+
+  h3 {
+    margin-top: 40px;
+  }
+
+  th,
+  td {
+    padding: 12px;
+  }
+
+  th {
+    width: 36%;
+  }
 }
