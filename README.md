@@ -46,8 +46,8 @@
     <iframe
       src="https://openprocessing.org/sketch/3073222/embed/"
       title="tuuuukunが制作したOpenProcessingの作品"
-      width="400"
-      height="400"
+      width="600"
+      height="600"
       style="max-width: 100%; border: 0;"
       loading="lazy">
     </iframe>
