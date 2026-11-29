@@ -8,7 +8,7 @@
   </head>
   <body>
     <h1>たかのポートフォリオ</h1>
-
+    <img src="夫婦岩.png">;
     
     <h2>About</h2>
     <p>
